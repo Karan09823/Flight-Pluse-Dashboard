@@ -63,7 +63,8 @@ Tracks network-wide punctuality and delay performance.
 - Monthly OTP vs. delay trend line to separate seasonal effects from structural ones
 - Day-of-week × hour-of-day OTP heatmap to identify recurring operational pinch points (e.g., Saturday shows the widest OTP swing across the week, from 66.67% to 100%)
 
-![Operations Overview](images/operations_overview.png)
+<img width="1311" height="737" alt="image" src="https://github.com/user-attachments/assets/c1df2cfb-2dbb-4247-bf2a-ab10b3e5860a" />
+
 
 ### 2. Demand Intelligence
 Quantifies revenue at risk from bookings that never fly.
@@ -72,7 +73,8 @@ Quantifies revenue at risk from bookings that never fly.
 - Cancellation Reasons breakdown: **"Found Cheaper Flight" (28.6%) and "Schedule Change" (21.6%)** are the two largest drivers — a signal that pricing competitiveness and schedule reliability, not just customer behavior, are contributing to lost bookings
 - Route Risk Matrix (bubble chart) plots no-show rate against cancellation rate by route type, isolating which domestic vs. international routes are structurally riskier
 
-![Demand Intelligence](images/demand_intelligence.png)
+<img width="1312" height="740" alt="image" src="https://github.com/user-attachments/assets/977b07e4-b32e-4737-ba48-4b2579cce170" />
+
 
 ### 3. Ancillary Revenue
 Breaks down non-ticket revenue performance.
@@ -81,7 +83,8 @@ Breaks down non-ticket revenue performance.
 - Ancillary spend segmentation by age group and loyalty tier shows **Young Adults (25–34) consistently outspend Youth (18–24) across every tier**, useful for targeting upsell campaigns
 - Ancillary Network View (treemap) surfaces which specific routes over- or under-index on ancillary spend relative to network average — useful for route-level pricing/bundling decisions
 
-![Ancillary Revenue](images/ancillary_revenue.png)
+<img width="1313" height="735" alt="image" src="https://github.com/user-attachments/assets/d1e2b0cf-9eaf-424a-b712-e5bdbffe2d8d" />
+
 
 ### 4. Network Health Scorecard
 A consolidated, route-level view for leadership reporting — combining OTP, no-show rate, cancellation rate, demand conversion, and ancillary revenue per passenger into one conditional-formatted table, plus network-wide gauges and quarterly trend.
@@ -93,7 +96,8 @@ A consolidated, route-level view for leadership reporting — combining OTP, no-
 - Baggage and seat selection remain the strongest non-ticket revenue contributors network-wide
 - Quarterly operations show a clear seasonal pattern, with performance dipping in peak-travel quarters — indicating that demand surges are currently outpacing operational capacity rather than being absorbed by it
 
-![Network Health Scorecard](images/network_health_scorecard.png)
+<img width="1316" height="742" alt="image" src="https://github.com/user-attachments/assets/a82adbae-cab9-4653-af19-5c13eb3f5469" />
+
 
 ---
 
@@ -124,7 +128,7 @@ FlightPulse-PowerBI-Dashboard/
 │   ├── demand_intelligence.png
 │   ├── ancillary_revenue.png
 │   └── network_health_scorecard.png
-└── data/                         # (optional) sample/raw data used, if shareable
+└── data/                         
 ```
 
 ---
@@ -149,4 +153,3 @@ FlightPulse-PowerBI-Dashboard/
 
 **Karan Kumar Sahu**
 Data Analyst | SQL · Python · Power BI
-[LinkedIn](#) · [GitHub](https://github.com/Karan09823) · [Portfolio](#)
